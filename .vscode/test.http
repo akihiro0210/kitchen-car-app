@@ -1,0 +1,14 @@
+### 1. 全件取得 (GET)
+GET http://localhost:3000/api/sales
+
+### 2. データの更新 (PUT) - IDは1番を想定
+PUT http://localhost:3000/api/sales/1
+Content-Type: application/json
+
+{
+    "item_name": "特製大盛りオムライス",
+    "amount": 1500
+}
+
+### 3. データの削除 (DELETE) - IDは1番を想定
+DELETE http://localhost:3000/api/sales/1

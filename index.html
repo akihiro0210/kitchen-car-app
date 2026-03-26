@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+    <meta charset="UTF-8">
+    <title>キッチンカー・レジシステム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>キッチンカー・レジシステム</h1>
+    
+    <button id="omurice-btn">オムライス (1000円)</button>
+    <button id="curry-btn">特製カレー (800円)</button>
+    <button id="reset-btn" style="background-color: #ffcccc;">売上リセット</button>
+    
+    <hr>
+
+    <h2>本日の売上合計： <span id="total-display">0</span> 円</h2>
+
+    <hr>
+<h3>注文履歴</h3>
+    <ul id="history-list"></ul>
+
+    <hr>
+    <h3>メニュー別集計</h3>
+    <div id="summary-display"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+<hr>

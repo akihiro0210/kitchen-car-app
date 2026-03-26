@@ -1,0 +1,57 @@
+/* 1. 背景を真っ暗にして、映画のような雰囲気に */
+body {
+    background-color: #1a1a1a;
+    color: #00ff9d; /* ネオングリーン */
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+/* 2. 売上表示を「デジタルサイネージ」風に */
+h2 {
+    font-size: 3rem;
+    background: #000;
+    border: 3px solid #00ff9d;
+    border-radius: 50px; /* 楕円形 */
+    padding: 20px;
+    box-shadow: 0 0 20px #00ff9d; /* 外側に光を放つ */
+    margin: 40px 0;
+}
+
+#total-display {
+    color: #fff;
+    text-shadow: 0 0 10px #00ff9d;
+}
+
+/* 3. ボタンを「巨大なスイッチ」に */
+button {
+    width: 250px;
+    height: 100px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 15px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px #999; /* 押しボタン風の立体感 */
+    transition: 0.1s;
+}
+
+#omurice-btn { background-color: #ffcc00; color: #000; }
+#curry-btn { background-color: #ff5722; color: #fff; }
+
+/* 4. ボタンを押した時の「カチッ」という沈み込み */
+button:active {
+    box-shadow: 0 2px #666;
+    transform: translateY(6px);
+}
+
+/* 5. 履歴リストを「半透明のパネル」に */
+#history-list, #summary-display {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: left;
+    color: #fff;
+    list-style: none; /* 点を消す */
+}
